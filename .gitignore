@@ -1,0 +1,14 @@
+# Pure Goldbach PGOM Formalization - Gitignore
+# Exclude build artifacts and temporary files
+
+.lake/
+*.olean
+*.olean.lock
+lake-manifest.json
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+pgom_lean/.lake/packages/mathlib/
+pgom_lean/.lake/build/
