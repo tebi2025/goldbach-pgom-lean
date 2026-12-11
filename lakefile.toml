@@ -1,0 +1,12 @@
+name = "pgom_lean"
+version = "0.1.0"
+defaultTargets = ["pgom"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "pgom"
+srcDir = "pgom"
+roots = ["pgom.PGOM_Core_Lean4"]
